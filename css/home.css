@@ -1,0 +1,92 @@
+/* banner start */
+#banner {
+    height: 60vh;
+    background-image: url("../images/profession-banner.jpg");
+    background-size: cover;
+    background-position: top;
+    background-blend-mode: overlay;
+    background-color: rgba(0, 0, 0, 0.5);
+}
+
+/* banner end */
+
+
+/* about start */
+#about {
+    height: 50vh;
+}
+/* about end */
+
+
+
+/* testimonials start */
+.testimonial-user-profile {
+    height: 100px;
+    width: 100px;
+    /* background-color: orange; */
+    border-radius: 50%;
+    object-fit: cover;
+    object-position: top;
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.2);
+}
+
+.testimonial-desc{
+    width: 65%;
+    /* background-color: powderblue !important; */
+}
+.rating-container {
+    margin-top: 10px !important;
+    /* background-color: lightcoral; */
+}
+.rating-container .rating-star{
+    color: gold !important;
+}
+
+/* Next arrow */
+.carousel-control-prev-icon {
+    background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-arrow-left-circle" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1 8a7 7 0 1 0 14 0A7 7 0 0 0 1 8m15 0A8 8 0 1 1 0 8a8 8 0 0 1 16 0m-4.5-.5a.5.5 0 0 1 0 1H5.707l2.147 2.146a.5.5 0 0 1-.708.708l-3-3a.5.5 0 0 1 0-.708l3-3a.5.5 0 1 1 .708.708L5.707 7.5z"/></svg>') !important;
+}
+
+/* Previous arrow */
+.carousel-control-next-icon {
+    background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-arrow-right-circle" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1 8a7 7 0 1 0 14 0A7 7 0 0 0 1 8m15 0A8 8 0 1 1 0 8a8 8 0 0 1 16 0M4.5 7.5a.5.5 0 0 0 0 1h5.793l-2.147 2.146a.5.5 0 0 0 .708.708l3-3a.5.5 0 0 0 0-.708l-3-3a.5.5 0 1 0-.708.708L10.293 7.5z"/></svg>') !important;
+}
+/* testimonials end */
+
+
+
+
+/* Contact start */
+form #userMessage{
+    height: 160px !important;
+}
+/* Contact end */
+
+
+
+
+
+
+
+
+
+
+
+
+/* Media query start */
+/* banner start */
+@media only screen and (max-width: 768px) {
+
+    #about {
+        height: auto;
+    }
+}
+
+@media only screen and (max-width: 500px) {
+    #banner {
+        height: 50vh;
+    }
+
+}
+
+/* banner end */
